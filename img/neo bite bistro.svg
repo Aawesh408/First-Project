@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="300" height="100" viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+  <!-- Shield -->
+  <path d="M256 40 L400 100 L400 220 C400 360 340 472 256 472 C172 472 112 360 112 220 L112 100 Z"
+        fill="#3C3F58"/>
+  <!-- Fork/Flame Icon -->
+  <g transform="translate(256 160) scale(1.2)">
+    <path d="M-40 0 L-20-60 L-20 120 L0 80 L20 120 L20-60 L40 0"
+          fill="#FFD369"/>
+  </g>
+  <!-- Wordmark -->
+  <text x="256" y="320" text-anchor="middle" font-family="Georgia, serif" font-size="52" fill="#3C3F58"
+        style="font-weight:bold;">NEO BITE</text>
+  <text x="256" y="370" text-anchor="middle" font-family="Brush Script MT, cursive" font-size="48" fill="#FFD369">bistro</text>
+  <!-- EST tag -->
+  <text x="256" y="410" text-anchor="middle" font-family="Georgia, serif" font-size="22" fill="#FFD369"
+        style="letter-spacing:2px;">EST. 2014</text>
+</svg>

@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Register – Hotel Neo Bite Bistro</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/auth.css">
+  <script>
+    function validateForm() {
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const password = document.getElementById('password').value.trim();
+      const cpassword = document.getElementById('cpassword').value.trim();
+
+      if (name === '' || email === '' || password === '' || cpassword === '') {
+        alert('All fields are required.');
+        return false;
+      }
+
+      if (password !== cpassword) {
+        alert('Passwords do not match.');
+        return false;
+      }
+
+      // Simple client-side registration: save user to localStorage
+      const user = { name: name, email: email };
+      localStorage.setItem('hotel_user', JSON.stringify(user));
+      alert('Registration successful!');
+      // Redirect to rooms so user can book
+      window.location.href = 'rooms.html';
+      return false;
+    }
+  </script>
+</head>
+<body class="auth-body">
+  <div class="auth-wrapper">
+          <p class="return"><a href="login.html">&larr; Back</a></p>
+
+    <div class="auth-card">
+      <h1>Create Account</h1>
+      <p class="sub">Join the Bistro family</p>
+
+      <form class="auth-form" action="resigter.php" method="post">
+        <label>
+          <span>Full Name</span>
+          <input type="text" name="name" id="name" required>
+        </label>
+        <label>
+          <span>Number</span>
+          <input type="number" name="number" id="number" required>
+        </label>
+
+        <label>
+          <span>Email</span>
+          <input type="email" name="email" id="email" required>
+        </label>
+
+        <label>
+          <span>Password</span>
+          <input type="password" name="password" id="password" required>
+        </label>
+
+        <label>
+          <span>Confirm Password</span>
+          <input type="password" name="cpassword" id="cpassword" required>
+        </label>
+
+        <button type="button" onclick="validateForm()">Register</button>
+
+        <p class="switch">
+          Already a member? <a href="login.html">Login here</a>
+        </p>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

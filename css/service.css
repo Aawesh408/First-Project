@@ -1,0 +1,104 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap');
+
+:root {
+    --primary: #3C3F58;
+    --accent: #FFD369;
+    --light: #F5F5F5;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--light);
+    color: #333
+}
+
+.service-detail {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, .1);
+    text-align: center;
+}
+
+.icon {
+    font-size: 3rem;
+    color: var(--accent);
+    margin-bottom: 1rem
+}
+
+.service-detail h1 {
+    color: var(--primary);
+    margin-bottom: .5rem
+}
+
+.service-detail p {
+    margin-bottom: 1rem;
+    color: #555
+}
+
+.service-detail ul {
+    list-style: none;
+    margin-bottom: 2rem;
+    text-align: left;
+    display: inline-block
+}
+
+.service-detail li {
+    margin: .5rem 0;
+    font-size: .95rem
+}
+
+
+
+.modal {
+    display: none;
+    /* Hidden by default */
+    position: fixed;
+    /* Stay in place */
+    z-index: 1;
+    /* Sit on top */
+    left: 0;
+    top: 0;
+    width: 100%;
+    /* Full width */
+    height: 100%;
+    /* Full height */
+    overflow: auto;
+    /* Enable scroll if needed */
+    background-color: rgb(0, 0, 0);
+    /* Fallback color */
+    background-color: rgba(0, 0, 0, 0.4);
+    /* Black w/ opacity */
+}
+
+/* Modal Content/Box */
+.modal-content {
+    background-color: #fefefe;
+   margin: 15% auto;
+    /* 15% from the top and centered */
+    border: 1px solid #888;
+    width: 50%;
+    /* Could be more or less, depending on screen size */
+}
+
+/* The Close Button */
+.close {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+    margin-top: -120px;
+    right: 0;
+}
+
+.close:hover,
+.close:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
